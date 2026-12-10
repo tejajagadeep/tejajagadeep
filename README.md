@@ -1,6 +1,6 @@
 # Hi, I'm Kollimarla Jagadeep 👋
 
-**Senior Software Engineer at HSBC Technology India** · `Java (8/21) · Spring Boot · Microservices · Angular · Cloud/K8s`  
+**Senior Software Engineer at HSBC Technology India** · `Java · Spring Boot · Microservices · Angular · Cloud/K8s`  
 📍 Hyderabad, India · 5+ years building banking systems · 🎯 Long-term path: **Senior Software Architect**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-tejajagadeep.github.io-0A66C2?style=flat-square&logo=githubpages&logoColor=white)](https://tejajagadeep.github.io/)
