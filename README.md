@@ -31,7 +31,7 @@ I build fast, resilient Java & Spring Boot microservices on **GCP Kubernetes** i
 ### 🛠️ Core Stack
 | Area | Technologies |
 | :--- | :--- |
-| **Backend** | Java (8, 21), Spring Boot, Spring Security, Spring Cloud, Microservices, OpenFeign, Resilience4j, Kafka, Hibernate/JPA |
+| **Backend** | Java, Spring Boot, Spring Security, Spring Cloud, Microservices, OpenFeign, Resilience4j, Kafka, Hibernate/JPA |
 | **Frontend & Mobile** | Angular, TypeScript, JavaScript, HTML5/CSS3, Dart, Flutter (Material 3) |
 | **Data & Platforms** | SQL, MySQL, MongoDB, Microsoft Dataverse, Power Automate, Power Apps, IBM i (AS/400) |
 | **Cloud, DevOps & AI** | AWS, GCP, Kubernetes, Docker, Jenkins, GitHub Actions, Splunk, GitHub Copilot, Claude Code |
