@@ -45,7 +45,7 @@ I build fast, resilient Java & Spring Boot microservices on **GCP Kubernetes** i
 - **Software Engineering Intern — Cognizant Technology Solutions** *(Kochi · Mar 2021 – Aug 2021)*: Built and deployed a full-stack Java/Spring Boot/Angular/SQL/AWS app from scratch; recognized for completing the case study in 1 week.
 
 #### Certifications & Education
-- **Certifications:** AWS Certified Cloud Practitioner · White Belt 2025 - Java Spring API (Secure Code Warrior) · Power Apps Developer White Belt (HSBC) · GitHub Copilot - Java Developer *(in progress: GH-300, PL-900)* · Cognizant GenC Next PDP & FSE1 Accreditation
+- **Certifications:** AWS Certified Cloud Practitioner · White Belt 2025 - Java Spring API (Secure Code Warrior) · Power Apps Developer White Belt (HSBC) · GitHub Copilot (Microsoft)· Cognizant GenC Next PDP & FSE1 Accreditation
 - **Education:** B.Tech in Computer Science & Engineering — Lovely Professional University (`2017 – 2021`) · Scaler Software Development & Problem Solving (`Nov 2023 – Apr 2025`)
 
 #### Beyond Code
